@@ -134,7 +134,7 @@ const Detail = () => {
     const isLoggedIn = sessionStorage.getItem("adminLoggedIn");
     if (!isLoggedIn) {
       window.location.replace("/admin-login");
-    }
+   }
   }, []);
 
   useEffect(() => {

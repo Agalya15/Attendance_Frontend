@@ -49,3 +49,68 @@ h2 {
   border: none;
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
 }
+
+/* Mobile (up to 576px) */
+@media (max-width: 576px) {
+  .add-employee-container {
+    padding: 15px;
+    flex-direction: column;
+  }
+
+  .employee-card {
+    max-width: 100%;
+    border-radius: 8px;
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .form-label {
+    font-size: 0.9rem;
+  }
+
+  .form-control {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .btn-primary {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+/* Tablet (577px - 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+  .employee-card {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .form-label {
+    font-size: 1rem;
+  }
+}
+
+/* Small Laptop (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .employee-card {
+    max-width: 600px;
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .form-label {
+    font-size: 1rem;
+  }
+}

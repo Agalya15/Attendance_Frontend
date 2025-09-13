@@ -81,3 +81,83 @@
 .backBtn:hover {
   background: #005a9e;
 }
+
+/* Mobile (up to 576px) */
+@media (max-width: 576px) {
+  .requestsContainer {
+    padding: 15px;
+    margin: 15px;
+  }
+
+  .requestsContainer h2 {
+    font-size: 1.4rem;
+  }
+
+  .requestCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 15px;
+  }
+
+  .requestCard h3 {
+    font-size: 1rem;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .btn {
+    flex: 1;
+    font-size: 1rem;
+    padding: 8px 10px;
+  }
+
+  .backBtn {
+    width: 100%;
+    justify-content: center;
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}
+
+/* Tablet (577px - 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+  .requestsContainer {
+    max-width: 95%;
+    padding: 18px;
+  }
+
+  .requestCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .btn {
+    font-size: 1.1rem;
+    padding: 9px 12px;
+  }
+}
+
+/* Small Laptop (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .requestsContainer {
+    max-width: 700px;
+  }
+
+  .requestsContainer h2 {
+    font-size: 1.6rem;
+  }
+
+  .requestCard h3 {
+    font-size: 1.1rem;
+  }
+}

@@ -93,3 +93,82 @@
   background-color: #0056b3;
   transform: scale(1.05);
 }
+
+/* 📱 Responsive Styles */
+@media (max-width: 1024px) {
+  .adminLoginCard {
+    padding: 25px;
+    max-width: 350px;
+  }
+
+  .adminLoginTitle {
+    font-size: 22px;
+  }
+
+  .inputField, 
+  .loginBtn {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .adminLoginWrapper {
+    padding: 15px;
+  }
+
+  .adminLoginCard {
+    padding: 20px;
+    max-width: 320px;
+  }
+
+  .adminLoginTitle {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .homeButton {
+    top: 15px;
+    left: 15px;
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .inputField, 
+  .loginBtn {
+    font-size: 14px;
+    padding: 9px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .adminLoginWrapper {
+    padding: 10px;
+  }
+
+  .adminLoginCard {
+    padding: 15px;
+    max-width: 100%;
+  }
+
+  .adminLoginTitle {
+    font-size: 18px;
+  }
+
+  .homeButton {
+    top: 10px;
+    left: 10px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .inputField, 
+  .loginBtn {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .errorMsg {
+    font-size: 0.8rem;
+  }
+}

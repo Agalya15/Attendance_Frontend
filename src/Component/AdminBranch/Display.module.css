@@ -206,5 +206,102 @@
   line-height: 28px;
 }
 
+/* 📱 Responsive Styles */
+@media (max-width: 1024px) {
+  .displayContainer {
+    padding: 15px 20px;
+  }
+
+  .topBar h2 {
+    font-size: 22px;
+  }
+
+  .filterBox input {
+    width: 220px;
+    font-size: 13px;
+  }
+
+  .employeeTable th, 
+  .employeeTable td {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topBar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .backBtn, 
+  .addEmployeeBtn {
+    width: 100%;
+    margin: 5px 0;
+    font-size: 13px;
+  }
+
+  .filterBox {
+    justify-content: center;
+  }
+
+  .filterBox input {
+    width: 90%;
+  }
+
+  .employeeTable th,
+  .employeeTable td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .actionsCell {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topBar h2 {
+    font-size: 18px;
+  }
+
+  .backBtn, 
+  .addEmployeeBtn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .filterBox input {
+    font-size: 12px;
+    width: 100%;
+  }
+
+  .employeeTable th,
+  .employeeTable td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .pagination button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+
+  .pagination span {
+    font-size: 12px;
+  }
+
+  .editIcon, .deleteIcon {
+    font-size: 16px;
+    width: 24px;
+    height: 24px;
+  }
+}
 
 
